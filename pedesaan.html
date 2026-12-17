@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesona Desa cinematic - Suasana Pedesaan</title>
+
+  <!-- Font modern dari Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Menghubungkan file CSS -->
+  <link rel="stylesheet" href="pedesaan.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       PART 1. MEMBUAT NAVBAR
+       ========================================================= -->
+  <nav class="navbar" id="navbar">
+    <div class="wrapper nav-inner">
+      <div class="logo">
+        <a href="#home">Desa <span>cinematic</span></a>
+      </div>
+
+      <!-- Tombol menu hamburger (muncul di layar HP/tablet kecil) -->
+      <button class="tombol-menu" id="tombolMenu" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span class="garis"></span>
+        <span class="garis"></span>
+        <span class="garis"></span>
+      </button>
+
+      <div class="menu" id="menuNavigasi">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#online">Jelajah Online</a></li>
+          <li><a href="#offline">Kunjungan Langsung</a></li>
+          <li><a href="#partner">Komunitas</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#offline" class="tbl-pesan">Lihat Lokasi</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- =======================================================
+         PART 2. MEMBUAT WRAPPER ATAS (HERO SECTION)
+         ======================================================= -->
+    <section id="home" class="hero">
+      <div class="wrapper hero-inner">
+        <div class="kolom">
+          <span class="badge-tagline">Tenang, Sejuk &amp; Alami</span>
+          <h1>Menikmati Kehidupan Tenang di Tengah Suasana Pedesaan</h1>
+          <p class="deskripsi">
+            Hamparan sawah hijau, udara pagi yang sejuk, gemericik aliran sungai,
+            dan kehangatan warga desa yang saling menyapa. Sebuah ruang sederhana
+            untuk mengenal kembali keindahan alam dan budaya lokal pedesaan.
+          </p>
+
+          <div class="hero-aksi">
+            <a href="#online" class="tbl-utama">Jelajahi Suasana</a>
+            <a href="#offline" class="tbl-sekunder">Info Lokasi Desa</a>
+          </div>
+
+          <div class="hero-poin">
+            <div class="poin-item">
+              <strong>Alam Asri</strong>
+              <span>Sawah &amp; perbukitan hijau</span>
+            </div>
+            <div class="poin-item">
+              <strong>Udara Sejuk</strong>
+              <span>Jauh dari hiruk pikuk kota</span>
+            </div>
+            <div class="poin-item">
+              <strong>Warga Ramah</strong>
+              <span>Tradisi gotong royong</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-gambar">
+          <!-- GANTI src di bawah dengan foto pemandangan desa, misalnya: images/hero-desa.jpg -->
+          <img
+            src="OIP.jpg"
+            alt="Hamparan sawah hijau dan jalan setapak di suasana pedesaan pada pagi hari"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         PART 3. MEMBUAT SECTION ONLINE (GALERI & CERITA DIGITAL)
+         ======================================================= -->
+    <section id="online" class="online-section">
+      <div class="wrapper">
+        <div class="section-header">
+          <span class="label-section">Jelajah Online</span>
+          <h2>Potret Suasana Pedesaan</h2>
+          <p>
+            Kenali sisi terbaik kehidupan desa dari layar Anda melalui potret
+            alam, kegiatan harian warga, dan keindahan sudut desa setiap hari.
+          </p>
+        </div>
+
+        <div class="kartu-grid">
+          <!-- Kartu 1 -->
+          <article class="kartu-suasana">
+            <div class="kartu-gambar">
+              <!-- GANTI src dengan foto asli, misalnya: images/sawah-pagi.jpg -->
+              <img
+                src="padang sawah.jpg"
+                alt="Pemandangan sawah hijau berkabut tipis saat matahari terbit"
+              >
+            </div>
+            <div class="kartu-konten">
+              <span class="badge-kategori">Pagi Hari</span>
+              <h3>Hamparan Sawah Hijau</h3>
+              <p>
+                Cahaya matahari pagi menyinari pematang sawah yang basah oleh
+                embun, menghadirkan pemandangan tenang dan udara segar.
+              </p>
+            </div>
+          </article>
+
+          <!-- Kartu 2 -->
+          <article class="kartu-suasana">
+            <div class="kartu-gambar">
+              <!-- GANTI src dengan foto asli, misalnya: images/jalan-desa.jpg -->
+              <img
+                src="pohon.jpg"
+                alt="Jalan setapak pedesaan yang rindang oleh pepohonan"
+              >
+            </div>
+            <div class="kartu-konten">
+              <span class="badge-kategori">Lingkungan</span>
+              <h3>Jalan Desa yang Rindang</h3>
+              <p>
+                Pepohonan besar dan rumah sederhana berjajar di sepanjang jalan
+                kecil yang nyaman untuk berjalan kaki di pagi maupun sore hari.
+              </p>
+            </div>
+          </article>
+
+          <!-- Kartu 3 -->
+          <article class="kartu-suasana">
+            <div class="kartu-gambar">
+              <!-- GANTI src dengan foto asli, misalnya: images/sungai-jernih.jpg -->
+              <img
+                src="sungai.jpg"
+                alt="Aliran sungai jernih berbatu di tepi desa"
+              >
+            </div>
+            <div class="kartu-konten">
+              <span class="badge-kategori">Alam</span>
+              <h3>Gemericik Sungai Alami</h3>
+              <p>
+                Aliran air dari perbukitan melintasi bebatuan tepi desa, menjadi
+                pengairan sawah sekaligus penyejuk suasana sekitar.
+              </p>
+            </div>
+          </article>
+
+          <!-- Kartu 4 -->
+          <article class="kartu-suasana">
+            <div class="kartu-gambar">
+              <!-- GANTI src dengan foto asli, misalnya: images/senja-desa.jpg -->
+              <img
+                src="sunset.jpg"
+                alt="Langit senja keemasan di atas perbukitan desa"
+              >
+            </div>
+            <div class="kartu-konten">
+              <span class="badge-kategori">Sore Hari</span>
+              <h3>Senja Hangat di Perbukitan</h3>
+              <p>
+                Menjelang malam, langit berubah jingga keemasan di balik deretan
+                pohon kelapa dan bukit yang tenang.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         PART 3. MEMBUAT SECTION OFFLINE (KUNJUNGAN LANGSUNG)
+         (Mengikuti penomoran ganda pada dokumen panduan PDF)
+         ======================================================= -->
+    <section id="offline" class="offline-section">
+      <div class="wrapper offline-grid">
+        <div class="offline-gambar">
+          <!-- GANTI src dengan foto suasana desa lainnya, misalnya: images/pemandangan-lokasi.jpg -->
+          <img
+            src="OIPb.jpg"
+            alt="Suasana halaman asri dan perbukitan di kawasan pedesaan"
+          >
+        </div>
+
+        <div class="offline-info">
+          <span class="label-section">Kunjungan Langsung</span>
+          <h2>Rasakan Suasana Desa Secara Langsung</h2>
+          <p class="deskripsi">
+            Datang dan rasakan langsung kesejukan udara pagi, berjalan santai di
+            sekitar pematang sawah, serta melihat keindahan alam desa dari dekat
+            bersama keluarga atau teman.
+          </p>
+
+          <div class="info-list">
+            <div class="info-item">
+              <h3>Lokasi Kawasan</h3>
+              <p>Dusun Sumber Asri, Kawasan Perbukitan Hijau, Jawa Timur</p>
+            </div>
+            <div class="info-item">
+              <h3>Waktu Terbaik Berkunjung</h3>
+              <p>Pagi hari pukul 06.00 - 09.00 WIB atau sore hari pukul 15.30 - 17.30 WIB</p>
+            </div>
+            <div class="info-item">
+              <h3>Suasana &amp; Etika</h3>
+              <p>Jaga kebersihan lingkungan, tetap ramah kepada warga setempat, dan hindari kebisingan berlebih.</p>
+            </div>
+          </div>
+
+          <a
+            href="https://maps.google.com/?q=Jawa+Timur"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="tbl-maps"
+          >Buka di Google Maps</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         PART 4. MEMBUAT SECTION PARTNER (KOMUNITAS & DUKUNGAN)
+         ======================================================= -->
+    <section id="partner" class="partner-section">
+      <div class="wrapper">
+        <div class="section-header">
+          <span class="label-section">Kebersamaan</span>
+          <h2>Komunitas &amp; Dukungan Warga</h2>
+          <p>
+            Kelestarian dan kenyamanan suasana pedesaan terjaga berkat kerja
+            sama erat antarwarga, pemuda desa, dan kelompok lingkungan lokal.
+          </p>
+        </div>
+
+        <div class="partner-grid">
+          <div class="kartu-partner">
+            <div class="partner-logo">POKDARWIS</div>
+            <p class="partner-kategori">Kelompok Sadar Alam</p>
+          </div>
+
+          <div class="kartu-partner">
+            <div class="partner-logo">KARANG TARUNA</div>
+            <p class="partner-kategori">Pemuda &amp; Kebersihan Desa</p>
+          </div>
+
+          <div class="kartu-partner">
+            <div class="partner-logo">KELOMPOK TANI</div>
+            <p class="partner-kategori">Pengelola Lahan Hijau</p>
+          </div>
+
+          <div class="kartu-partner">
+            <div class="partner-logo">KOMUNITAS FOTO</div>
+            <p class="partner-kategori">Dokumentasi Alam Desa</p>
+          </div>
+
+          <div class="kartu-partner">
+            <div class="partner-logo">GERAKAN ASRI</div>
+            <p class="partner-kategori">Pelestarian Lingkungan</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       PART 5. MEMBUAT SECTION CONTACT
+       ========================================================= -->
+  <footer id="contact" class="contact-section">
+    <div class="wrapper footer-grid">
+      <div class="footer-col">
+        <h3 class="footer-brand">Desa <span>Asri</span></h3>
+        <p>
+          Halaman informasi sederhana untuk menampilkan ketenangan alam,
+          pemandangan hijau, serta kebersamaan kehidupan masyarakat pedesaan.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Navigasi</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#online">Jelajah Online</a></li>
+          <li><a href="#offline">Kunjungan Langsung</a></li>
+          <li><a href="#partner">Komunitas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Alamat Desa</h3>
+        <p>Dusun Sumber Asri</p>
+        <p>Kawasan Perbukitan Hijau, Jawa Timur</p>
+        <p class="jam-footer">Sekretariat: Senin - Sabtu</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Informasi &amp; Medsos</h3>
+        <p>Email: <a href="mailto:info@desaasri.example">info@desaasri.example</a></p>
+        <p>Balai Informasi Warga</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram Desa Asri">Instagram</a>
+          <a href="#" aria-label="YouTube Desa Asri">YouTube</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       PART 6. MEMBUAT COPYRIGHT
+       ========================================================= -->
+  <div id="copyright" class="copyright">
+    <div class="wrapper">
+      &copy; 2026 <strong>Pesona Desa Asri</strong>. All Rights Reserved.
+    </div>
+  </div>
+
+  <!-- =========================================================
+       SCRIPT RESPONSIF (TOGGLE MENU HAMBURGER MOBILE)
+       ========================================================= -->
+  <script>
+    const tombolMenu = document.getElementById('tombolMenu');
+    const menuNavigasi = document.getElementById('menuNavigasi');
+    const tautanMenu = menuNavigasi.querySelectorAll('a');
+    const navbar = document.getElementById('navbar');
+
+    tombolMenu.addEventListener('click', function () {
+      const terbuka = menuNavigasi.classList.toggle('aktif');
+      tombolMenu.classList.toggle('aktif', terbuka);
+      tombolMenu.setAttribute('aria-expanded', terbuka ? 'true' : 'false');
+    });
+
+    tautanMenu.forEach(function (link) {
+      link.addEventListener('click', function () {
+        menuNavigasi.classList.remove('aktif');
+        tombolMenu.classList.remove('aktif');
+        tombolMenu.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    window.addEventListener('scroll', function () {
+      if (window.scrollY > 12) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+  </script>
+</body>
+</html>
